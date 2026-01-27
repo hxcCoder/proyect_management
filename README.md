@@ -4,33 +4,33 @@ Este es un backend robusto y modular desarrollado con Node.js, Express y Postgre
 
 Características
 ---
-- Seguridad y Autenticación: Implementación de JWT para el control de acceso y bcrypt para el almacenamiento seguro de contraseñas.
+- *Seguridad y Autenticación*: Implementación de JWT para el control de acceso y bcrypt para el almacenamiento seguro de contraseñas.
 
-- Arquitectura Escalable: Código organizado en capas (rutas, controladores y modelos) para facilitar el mantenimiento y la escalabilidad.
+- *Arquitectura Escalable*: Código organizado en capas (rutas, controladores y modelos) para facilitar el mantenimiento y la escalabilidad.
 
-- Tipado Fuerte: Desarrollado en TypeScript para una mayor seguridad y legibilidad del código.
+- *Tipado Fuerte*: Desarrollado en TypeScript para una mayor seguridad y legibilidad del código.
 
-- Mapeo Objeto-Relacional: Uso de TypeORM para una interacción fluida y orientada a objetos con la base de datos PostgreSQL.
+- *Mapeo Objeto-Relacional*: Uso de TypeORM para una interacción fluida y orientada a objetos con la base de datos PostgreSQL.
 
-- Pruebas Automatizadas: Cobertura de tests unitarios y de integración con Jest y Supertest, garantizando la fiabilidad de los endpoints.
+- *Pruebas Automatizadas*: Cobertura de tests unitarios y de integración con Jest y Supertest, garantizando la fiabilidad de los endpoints.
 
-- Contenerización: Configuración lista para Docker, simplificando el entorno de desarrollo y el despliegue.
+- *Contenerización*: Configuración lista para Docker, simplificando el entorno de desarrollo y el despliegue.
 
 ⚙️ Tecnologías
 ---
-Runtime: Node.js
+*Runtime*: Node.js
 
-Framework: Express
+*Framework*: Express
 
-Base de Datos: PostgreSQL
+*Base de Datos*: PostgreSQL
 
-ORM: TypeORM
+*ORM*: TypeORM
 
-Lenguaje: TypeScript
+*Lenguaje*: TypeScript
 
-Autenticación: JWT (jose), bcrypt
+*Autenticación*: JWT (jose), bcrypt
 
-Testing: Jest, Supertest
+*Testing*: Jest, Supertest
 
 Instalación y Uso
 ---
