@@ -1,86 +1,65 @@
-Proyecto Backend- Gestión de Usuarios
----
-Este es un backend robusto y modular desarrollado con Node.js, Express y PostgreSQL. Está diseñado para gestionar usuarios, roles y autenticación, siguiendo estándares de la industria y las mejores prácticas de desarrollo.
+User Management API (Node/TS)
+-
+Servicio de gestión de usuarios y autenticación diseñado para ser el núcleo de identidades en aplicaciones modulares. El objetivo principal de este repositorio es demostrar un flujo de desarrollo profesional, desde el diseño de la base de datos hasta la validación de endpoints.
 
-Características
----
-- *Seguridad y Autenticación*: Implementación de JWT para el control de acceso y bcrypt para el almacenamiento seguro de contraseñas.
+🛠 Tech Stack & Decisiones
+-
+*TypeScript 5.x*: Tipado estricto para reducir errores en tiempo de ejecución.
 
-- *Arquitectura Escalable*: Código organizado en capas (rutas, controladores y modelos) para facilitar el mantenimiento y la escalabilidad.
+*Express & Node.js*: Framework ligero para el manejo de rutas.
 
-- *Tipado Fuerte*: Desarrollado en TypeScript para una mayor seguridad y legibilidad del código.
+*TypeORM (PostgreSQL)*: Implementación del patrón Data Mapper para desacoplar la base de datos de la lógica de negocio.
 
-- *Mapeo Objeto-Relacional*: Uso de TypeORM para una interacción fluida y orientada a objetos con la base de datos PostgreSQL.
+*JWT & Bcrypt*: Seguridad basada en estándares para autenticación stateless.
 
-- *Pruebas Automatizadas*: Cobertura de tests unitarios y de integración con Jest y Supertest, garantizando la fiabilidad de los endpoints.
+*Jest + Supertest*: Pruebas de integración que cubren el ciclo de vida de la petición.
 
-- *Contenerización*: Configuración lista para Docker, simplificando el entorno de desarrollo y el despliegue.
+Arquitectura
+-
 
-⚙️ Tecnologías
----
-*Runtime*: Node.js
+El código sigue una estructura de capas para facilitar el mantenimiento y los tests:
 
-*Framework*: Express
+*src/entities*: Modelos de datos y esquemas de base de datos.
 
-*Base de Datos*: PostgreSQL
+*src/services*: Lógica de negocio (donde ocurre la "magia").
 
-*ORM*: TypeORM
+*src/controllers*: Manejo de entrada/salida HTTP.
 
-*Lenguaje*: TypeScript
+*src/middlewares*: Capa de seguridad y validación de tokens.
 
-*Autenticación*: JWT (jose), bcrypt
+Quick Start
+-
 
-*Testing*: Jest, Supertest
+1. Requisitos
+Node.js v18+
 
-Instalación y Uso
----
-Clona el repositorio:
+PostgreSQL (o Docker instalado)
 
+2. Configuración
+   
 ```bash
-git clone https://github.com/hxcCoder/proyect_management.git
-cd proyect_management
-```
-Instala las dependencias:
-
-```bash
+git clone https://github.com/hxcCoder/User-Management-and-Documentation.git
 npm install
+cp .env.example .env # Configura tus credenciales aquí
 ```
 
-Crea un archivo .env en la raíz del proyecto y añade tus variables de entorno:
+4. Ejecución
 
-
-```bash
-PORT=3000
-DB_HOST=localhost
-DB_PORT=5432
-DB_USER=tu_usuario
-DB_PASSWORD=tu_contraseña
-DB_NAME=tu_base_de_datos
-JWT_SECRET=tu_secreto_secreto
-JWT_EXPIRES_IN=1d
-```
-
-Inicia la base de datos. Si tienes Docker instalado, usa:
+# Iniciar DB (vía Docker)
 
 ```bash
-
 docker-compose up -d
-Ejecuta el servidor en modo desarrollo:
-
 ```
+# Modo desarrollo
 ```bash
 npm run dev
 ```
-
-🧪 Pruebas Automatizadas
----
-Para ejecutar los tests, usa el siguiente comando. Se han configurado pruebas de integración para los endpoints de registro, login y gestión de usuarios.
+🧪 Pruebas (Test Suite)
+He implementado una suite de pruebas de integración para garantizar que las reglas de negocio se cumplan:
 
 ```bash
-
 npm run test
-
 ```
-👤 Autor
----
-Benjamin Millalonco - GitHub
+Auth Flow: Registro, login y generación de tokens.
+
+User Management: CRUD de usuarios y protección de rutas.
