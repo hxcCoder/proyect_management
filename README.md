@@ -55,6 +55,8 @@ docker-compose up -d
 npm run dev
 ```
 🧪 Pruebas (Test Suite)
+-
+
 He implementado una suite de pruebas de integración para garantizar que las reglas de negocio se cumplan:
 
 ```bash
